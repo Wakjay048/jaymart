@@ -15,7 +15,7 @@ CREATE TABLE users (
 
 -- Seed akun Owner default (tidak bisa register via form publik)
 INSERT INTO users (nama_lengkap, username, password_hash, role, shift_default)
-VALUES ('Bapak Jaya (Owner)', 'owner_jaymart', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'owner', 'Full Day');
+VALUES ('Bapak Jaya (Owner)', 'owner_jaymart', 'admin123', 'owner', 'Full Day');
 
 -- Tabel Produk & Master Data
 CREATE TABLE produk (
